@@ -3,8 +3,8 @@ A guide to getting up and running with Lotus Docs.
 ## Requirements
 
 - git
-- Go 󰥮 v1.20
-- Hugo 󰥮 v0.121.0 (**Extended version**)
+- Go > v1.20
+- Hugo > v0.121.0 (**Extended version**)
 
 ## Install Hugo
 
