@@ -145,3 +145,5 @@ hugo server -D
 ```
 
 Navigate to localhost:1313/docs/ and you should see a card link to the Example Page created earlier:
+
+![Example Page](imgs/example-page.png)
