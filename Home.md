@@ -4,7 +4,7 @@ Lotus Docs is an easily updated and customisable [Hugo](https://gohugo.io/) them
 <table>
     <tbody>
         <tr><td><a href="quickstart">Quickstart</a></td></tr>
-        <tr><td><a href="ladning-page">Landing Page</a></td></tr>
+        <tr><td><a href="landing-page">Landing Page</a></td></tr>
         <tr><td><a href="shortcodes">Shortcodes</a></td></tr>
         <tr><td><a href="search">Search</a></td></tr>
         <tr><td><a href="analytics">Analytics</a></td></tr>
